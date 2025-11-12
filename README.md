@@ -106,7 +106,7 @@
 ## 🖼️ 在线演示
 
 - **演示地址**: https://txt.yn68.cn
-- **示例笔记**: https://txt.yn68.cn/demo
+- **示例分享**: https://txt.yn68.cn?share=9bb76485f9e7
 
 ---
 
