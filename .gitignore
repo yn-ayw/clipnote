@@ -1,0 +1,47 @@
+# 忽略敏感数据目录
+_tmp/
+_passwords/
+_uploads/
+_shares/
+_settings/
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 忽略编辑器配置
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 忽略日志文件
+*.log
+error_log
+
+# 忽略临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# 忽略 PHP 缓存
+*.cache
+
+# 忽略环境配置文件（如果有）
+.env
+.env.local
+
+# 忽略 Composer 依赖（如果使用）
+/vendor/
+
+# 忽留 node_modules（如果有前端构建）
+node_modules/
+
+# 保留目录结构，但忽略内容
+!_tmp/.gitkeep
+!_passwords/.gitkeep
+!_uploads/.gitkeep
+!_shares/.gitkeep
+!_settings/.gitkeep

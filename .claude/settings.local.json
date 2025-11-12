@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:oss.yn68.cn)",
+      "Bash(dir /a .htaccess)",
+      "Bash(dir /b)",
+      "Bash(echo.)",
+      "Bash(_tmp/.gitkeep)",
+      "Bash(_passwords/.gitkeep)",
+      "Bash(_uploads/.gitkeep)",
+      "Bash(_shares/.gitkeep)",
+      "Bash(_settings/.gitkeep)",
+      "Bash(git init)",
+      "Bash(git config user.name \"YuNi\")",
+      "Bash(git config user.email \"26680060@qq.com\")",
+      "Bash(git add .)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
